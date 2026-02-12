@@ -1,0 +1,139 @@
+header p {
+    font-size: 16px;
+    color: rgb(156, 87, 87);
+}
+
+nav li {
+    float: right;
+    text-align: right;
+    margin: right 16px;
+    background-color: rgb(235, 241, 197);
+    margin-top: 50px;
+    list-style: none;
+    margin-right: 20px;
+    border-radius: 5px;
+    text-align: center;
+    padding: 5px;
+
+
+}
+
+nav ul li a {
+    text-decoration: none;
+    align-content: center;
+    color: rgb(156, 87, 87);
+    ;
+}
+
+body {
+    background-color: rgb(201, 177, 143);
+}
+
+header h3 {
+    display: inline-block;
+    vertical-align: bottom;
+    font-size: 14px;
+    text-align: center;
+    margin-left: 480px;
+}
+
+header h3 {
+    font-size: 18px;
+}
+
+header h1 {
+    margin-left: 400px;
+    color: rgb(158, 83, 83);
+}
+
+img h1 {
+    display: inline-block;
+}
+
+article p {
+    margin-left: 200px;
+    font-size: 16px;
+}
+
+.content {
+    display: flex;
+    justify-content: space-between;
+
+}
+
+nav {
+    height: 50vh;
+    width: 150px;
+
+}
+
+nav ul {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    padding-bottom: 30px;
+
+
+
+}
+
+footer h2 {
+    border: 1px solid rgb(119, 52, 52);
+    background-color: rgb(130, 56, 56);
+    width: 1000px;
+    margin-left: 100px;
+    text-align: center;
+}
+
+art1 h3 {
+    display: inline-block;
+    border: 1px solid rgb(173, 136, 88);
+    font-size: 20px;
+    vertical-align: top;
+}
+
+art2 P {
+    display: inline-block;
+    vertical-align: top;
+
+}
+art2 video{
+     vertical-align:text-top;
+}
+header h1 {
+       vertical-align: top;
+
+}
+article p {
+       margin-left: 450px;
+}
+header h5{
+     margin-left: 350px;
+     font-size: 18px;
+     margin-right:150px;
+}
+article h2{
+      text-align: center;
+}
+article p {
+     vertical-align: top;
+     display: inline-block;
+     margin-left: 30px;
+}
+#sec1 h3 {
+    display: inline-block;
+    vertical-align: top;
+     margin-left: 150px;
+     text-align: center;
+}
+#sec1 h3{
+      border: 1px solid rgb(100, 34, 65);
+      width: 250px;
+}
+#sec2 p{
+    margin-left: 20px;
+}
+ h3 p{
+     margin-left: 150px;
+     background-color: rgba(197, 169, 124, 0.402);
+}
